@@ -255,3 +255,27 @@ body {
 .group-text p {
     margin-bottom: 15px;
 }
+
+
+.group-gallery {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    margin: 20px 0 25px;
+}
+
+.group-gallery img {
+    display: block;
+    width: calc((100% - 24px) / 3);
+    height: 155px;
+    object-fit: cover;
+    border-radius: 7px;
+    border: 2px solid #e0e7ef;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.group-gallery img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
