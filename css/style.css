@@ -390,3 +390,62 @@ main.content .hobby-card p {
     line-height: 1.65;
     text-align: justify;
 }
+
+
+/* Рекламний блок сторінки "Цікаве" */
+.interesting-ad {
+    margin: 20px 0 25px;
+    padding: 22px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #17365d, #3476a8);
+    border-radius: 7px;
+}
+
+.interesting-ad h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.interesting-ad p {
+    line-height: 1.6;
+}
+
+/* Сітка статей */
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.article-card {
+    overflow: hidden;
+    background: #f3f7fb;
+    border-radius: 7px;
+    border-top: 4px solid #f28c28;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.article-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.article-content {
+    padding: 18px;
+}
+
+.article-content h3 {
+    margin-bottom: 15px;
+    color: #17365d;
+    font-size: 20px;
+}
+
+.article-content p {
+    margin-bottom: 14px;
+    line-height: 1.65;
+    text-align: justify;
+}
