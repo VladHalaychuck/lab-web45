@@ -736,3 +736,33 @@ main.content .hobby-card p {
         text-align: center;
     }
 }
+
+/* Бічна колонка однакової висоти */
+.col-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 200px;
+    padding: 12px;
+    background: #f3f7fb;
+    border-radius: 6px;
+}
+
+.col-side .ad {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.teaser {
+    display: flex;
+    flex-direction: column;
+}
+
+.teaser .more {
+    margin-top: auto;
+}
+
