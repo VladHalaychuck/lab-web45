@@ -175,19 +175,17 @@ body {
 
 
 .gallery {
+    display: block;
+    width: 100%;
     margin-bottom: 25px;
     font-size: 0;
-}
-
-.gallery > * {
-    font-size: 16px;
 }
 
 .gallery .big {
     display: inline-block;
     vertical-align: top;
-    width: 640px;
-    margin: 0 20px 0 0;
+    width: 62%;
+    margin-right: 2%;
 }
 
 .gallery .big img {
@@ -201,14 +199,14 @@ body {
 .thumbs {
     display: inline-block;
     vertical-align: top;
-    width: 390px;
+    width: 35%;
 }
 
 .thumbs img {
-    display: block;
-    width: 390px;
+    display: inline-block;
+    width: 100%;
     height: 120px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
     object-fit: cover;
     cursor: pointer;
     border-radius: 6px;
@@ -217,33 +215,4 @@ body {
 
 .thumbs img:hover {
     border-color: #f28c28;
-}
-
-.bio-text {
-    line-height: 1.7;
-    text-align: justify;
-}
-
-.bio-text p {
-    margin-bottom: 15px;
-}
-
-
-.bio-photos {
-    font-size: 0;
-    margin-top: 25px;
-}
-
-.bio-photos img {
-    display: inline-block;
-    vertical-align: top;
-    width: 32%;
-    height: 190px;
-    margin-right: 2%;
-    object-fit: cover;
-    border-radius: 6px;
-}
-
-.bio-photos img:last-child {
-    margin-right: 0;
 }
