@@ -673,3 +673,66 @@ main.content .hobby-card p {
         font-size: 22px;
     }
 }
+/* Додаткове виправлення мобільної версії */
+@media (max-width: 600px) {
+
+    /* Шапка */
+    .site-header .header-content {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 12px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .my-photo {
+        flex: none;
+        width: 120px;
+        height: 150px;
+    }
+
+    .header-text {
+        width: 100%;
+        flex: none;
+        text-align: center;
+    }
+
+    .header-text p {
+        margin: 6px 0;
+    }
+
+    .person {
+        width: 100%;
+        max-width: none;
+        flex: none;
+        text-align: center;
+    }
+
+    .person h1 {
+        font-size: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Меню */
+    .main-menu ul {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .main-menu li {
+        width: 100%;
+    }
+
+    .main-menu li a {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        text-align: center;
+    }
+}
