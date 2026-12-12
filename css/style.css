@@ -300,8 +300,6 @@ body {
     line-height: 1.6;
 }
 
-
-
 /* Три вертикальні колонки хобі */
 .hobby-columns {
     display: flex;
@@ -340,6 +338,54 @@ body {
 }
 
 .hobby-card p {
+    margin-bottom: 14px;
+    line-height: 1.65;
+    text-align: justify;
+}
+
+
+/* Виправлене оформлення сторінки хобі */
+
+main.content .hobby-columns {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+}
+
+main.content .hobby-card {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+    padding: 15px;
+    background: #f3f7fb;
+    border-radius: 7px;
+    border-top: 4px solid #f28c28;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+main.content .hobby-card img {
+    display: block !important;
+    width: 100% !important;
+    height: 190px !important;
+    min-height: 190px;
+    object-fit: cover !important;
+    object-position: center;
+    border-radius: 6px;
+    margin: 0 0 15px;
+}
+
+main.content .hobby-card h3 {
+    margin: 0 0 15px;
+    color: #17365d;
+    font-size: 19px;
+    text-align: center;
+}
+
+main.content .hobby-card p {
     margin-bottom: 14px;
     line-height: 1.65;
     text-align: justify;
