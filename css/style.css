@@ -106,3 +106,69 @@ body {
 .site-footer p {
     margin: 4px;
 }
+
+
+.col-main {
+    float: left;
+    width: 780px;
+}
+
+.col-side {
+    float: right;
+    width: 260px;
+}
+
+.teaser {
+    float: left;
+    width: 380px;
+    min-height: 150px;
+    margin-bottom: 20px;
+    padding: 12px 14px;
+    background: #f3f7fb;
+    border-left: 4px solid #f28c28;
+    border-radius: 4px;
+}
+
+.teaser:nth-child(odd) {
+    margin-right: 20px;
+}
+
+.teaser h3 {
+    margin: 0 0 8px;
+    color: #1f3a5f;
+}
+
+.teaser p {
+    margin: 0 0 10px;
+}
+
+.more {
+    color: #d66b12;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.more:hover {
+    text-decoration: underline;
+}
+
+.ad {
+    margin-bottom: 20px;
+    padding: 20px 12px;
+    min-height: 130px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #1f3a5f, #527da8);
+    border: 2px solid #f28c28;
+    border-radius: 8px;
+}
+
+.ad h3 {
+    margin-top: 0;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
