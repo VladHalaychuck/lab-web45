@@ -496,3 +496,180 @@ main.content .hobby-card p {
     line-height: 1.65;
     text-align: justify;
 }
+
+/* Адаптація для планшетів */
+@media (max-width: 900px) {
+
+    /* Шапка */
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .person {
+        max-width: none;
+        text-align: center;
+    }
+
+    /* Головна сторінка */
+    .columns {
+        flex-direction: column;
+    }
+
+    .col-main {
+        flex: 1 1 auto;
+    }
+
+    .col-side {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .col-side .ad {
+        flex: 1 1 200px;
+    }
+
+    /* Галерея */
+    .gallery {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .gallery .big {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .thumbs {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .thumbs img {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        margin-bottom: 0;
+    }
+
+    /* Сторінка групи */
+    .group-photos {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .group-photos figure {
+        flex: 1 1 200px;
+        width: auto;
+        margin: 0;
+    }
+
+    .group-gallery {
+        flex-wrap: wrap;
+    }
+
+    .group-gallery img {
+        flex: 1 1 200px;
+        width: auto;
+    }
+
+    /* Сторінка хобі */
+    main.content .hobby-columns {
+        flex-direction: column !important;
+    }
+
+    main.content .hobby-card {
+        width: 100%;
+    }
+
+    /* Сторінка цікавого */
+    .articles-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Адаптація для мобільних телефонів */
+@media (max-width: 600px) {
+
+    /* Загальні відступи */
+    .content {
+        padding: 15px;
+    }
+
+    /* Шапка */
+    .my-photo {
+        width: 120px;
+        height: 150px;
+    }
+
+    .person h1 {
+        font-size: 19px;
+    }
+
+    /* Головне меню */
+    .main-menu ul {
+        flex-direction: column;
+    }
+
+    .main-menu li a {
+        text-align: center;
+        padding: 10px;
+    }
+
+    /* Анонси */
+    .teaser {
+        flex: 1 1 100%;
+    }
+
+    /* Фотографії групи */
+    .group-photos {
+        flex-direction: column;
+    }
+
+    .group-photos figure {
+        width: 100%;
+    }
+
+    .group-gallery {
+        flex-direction: column;
+    }
+
+    .group-gallery img {
+        width: 100%;
+        height: 190px;
+    }
+
+    /* Мініатюри галереї */
+    .thumbs {
+        flex-direction: column;
+    }
+
+    .thumbs img {
+        width: 100%;
+        height: 150px;
+    }
+
+    .gallery .big img {
+        height: 280px;
+    }
+
+    /* Сторінка цікавого */
+    .article-card img {
+        height: 180px;
+    }
+
+    .article-content {
+        padding: 14px;
+    }
+
+    /* Заголовки */
+    h2 {
+        font-size: 22px;
+    }
+}
