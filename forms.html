@@ -54,10 +54,15 @@
 
         <p>
             <label for="password">Пароль:</label><br>
-            <input type="password" id="password" oninput="checkFields()">
+            <input type="password" id="password"
+       oninput="checkFields()"
+       style="background-color: red; color: white; font-size: 10pt; height: 28px;">
         </p>
 
         <button type="submit" id="sendButton" disabled>Надіслати</button>
+        <button type="reset" onclick="setTimeout(checkFields, 0)">
+    Очистити
+</button>
     </form>
 </section>
 
@@ -83,6 +88,43 @@
         <label for="newCity">Нове місто:</label><br>
         <input type="text" id="newCity" placeholder="Введіть назву міста">
         <button type="button" onclick="addToList()">Додати місто</button>
+    </p>
+</section>
+
+<section>
+    <h3>Керування відображенням рядків таблиці</h3>
+
+    <table id="demoTable" border="1" cellpadding="8">
+        <tr>
+            <th>Номер</th>
+            <th>Місто</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Тернопіль</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Львів</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Київ</td>
+        </tr>
+    </table>
+
+    <p>
+        <button type="button" onclick="hideDisplay()">
+            Приховати через display
+        </button>
+
+        <button type="button" onclick="hideVisibility()">
+            Приховати через visibility
+        </button>
+
+        <button type="button" onclick="showRows()">
+            Показати всі рядки
+        </button>
     </p>
 </section>
 

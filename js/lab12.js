@@ -44,3 +44,32 @@ function deleteItem() {
         handleSelect();
     }
 }
+
+function hideDisplay() {
+    const rows = document.querySelectorAll("#demoTable tr");
+
+    rows.forEach((row, index) => {
+        if (index > 0) {
+            row.style.display = "none";
+        }
+    });
+}
+
+function hideVisibility() {
+    const rows = document.querySelectorAll("#demoTable tr");
+
+    rows.forEach((row, index) => {
+        if (index > 0) {
+            row.style.visibility = "hidden";
+        }
+    });
+}
+
+function showRows() {
+    const rows = document.querySelectorAll("#demoTable tr");
+
+    rows.forEach(row => {
+        row.style.display = "";
+        row.style.visibility = "visible";
+    });
+}
