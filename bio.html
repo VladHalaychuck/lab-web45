@@ -63,6 +63,33 @@
     </div>
 </div>
 
+<section class="number-input">
+    <h3>Перевірка введення цифр</h3>
+    <p>Введіть число:</p>
+    <input type="text"
+           id="number-field"
+           placeholder="Тільки цифри"
+           onkeydown="return checkSymbol(event)">
+</section>
+
+<script>
+    function checkSymbol(event) {
+        const allowedKeys = [
+            "Backspace", "Delete", "Tab",
+            "ArrowLeft", "ArrowRight", "Home", "End"
+        ];
+
+        if (allowedKeys.includes(event.key)) {
+            return true;
+        }
+
+        if (!/^[0-9]$/.test(event.key)) {
+            return false;
+        }
+
+        return true;
+    }
+</script>
 
 <section class="bio-text">
     <h3>Про мене</h3>
