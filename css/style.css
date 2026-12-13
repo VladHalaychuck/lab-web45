@@ -809,18 +809,3 @@ main.content .hobby-card p {
 .error-box a:hover {
     background: #e47b16;
 }
-
-.weather-widget {
-    flex-direction: column;
-    justify-content: center;
-    padding: 12px;
-    background: #f3f7fb;
-    border: 1px solid #1f3a5f;
-    border-radius: 8px;
-}
-
-.weather-widget h3 {
-    color: #1f3a5f;
-    margin-top: 0;
-    text-align: center;
-}
