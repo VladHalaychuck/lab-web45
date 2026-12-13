@@ -44,12 +44,48 @@
     <h2>Робота з HTML-формами</h2>
 
     <section>
-        <h3>Форма входу</h3>
-    </section>
+    <h3>Форма входу</h3>
 
-    <section>
-        <h3>Список міст</h3>
-    </section>
+    <form action="forms.html" method="get" onsubmit="return formSubmit()">
+        <p>
+            <label for="username">Ім'я користувача:</label><br>
+            <input type="text" id="username" oninput="checkFields()">
+        </p>
+
+        <p>
+            <label for="password">Пароль:</label><br>
+            <input type="password" id="password" oninput="checkFields()">
+        </p>
+
+        <button type="submit" id="sendButton" disabled>Надіслати</button>
+    </form>
+</section>
+
+<section>
+    <h3>Список міст</h3>
+
+    <p>
+        <label for="cityList">Оберіть місто:</label><br>
+        <select id="cityList" onchange="handleSelect()">
+            <option value="">Оберіть місто</option>
+            <option value="Тернопіль">Тернопіль</option>
+            <option value="Львів">Львів</option>
+            <option value="Київ">Київ</option>
+            <option value="Івано-Франківськ">Івано-Франківськ</option>
+        </select>
+
+        <button type="button" id="deleteCity" onclick="deleteItem()" disabled>
+            Видалити місто
+        </button>
+    </p>
+
+    <p>
+        <label for="newCity">Нове місто:</label><br>
+        <input type="text" id="newCity" placeholder="Введіть назву міста">
+        <button type="button" onclick="addToList()">Додати місто</button>
+    </p>
+</section>
+
 </main>
 
 <footer class="site-footer">
