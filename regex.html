@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регулярні вирази — Галайчук Владислав</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/lab12.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="wrapper header-content">
+        <img class="my-photo" src="images/photo.jpg" alt="Фото студента">
+        <div class="header-text">
+            <a href="https://tntu.edu.ua/" class="university">
+                Тернопільський національний технічний
+                університет ім. Івана Пулюя
+            </a>
+            <p>Факультет інформаційних систем та технологій</p>
+            <p>Кафедра комп'ютерних систем та мереж</p>
+        </div>
+        <div class="person">
+            <p>Персональна сторінка</p>
+            <h1>Владислав Галайчук Володиморич</h1>
+            <p>Група СІс-31</p>
+        </div>
+    </div>
+</header>
+
+<nav class="main-menu">
+    <ul class="wrapper">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="bio.html">Біографія</a></li>
+        <li><a href="group.html">Моя група</a></li>
+        <li><a href="hobby.html">Хобі</a></li>
+        <li><a href="interesting.html">Цікаве</a></li>
+        <li><a href="forms.html">Форми</a></li>
+        <li><a href="register.html">Реєстрація</a></li>
+        <li class="current"><a href="regex.html">Регулярні вирази</a></li>
+    </ul>
+</nav>
+
+<main class="wrapper content">
+    <h2>Перевірка регулярних виразів</h2>
+
+    <section>
+        <h3>Заміна символів у тексті</h3>
+
+        <p id="sampleText">
+            Кожен студент групи СІс-31 вивчає JavaScript
+            з посмішкою на обличчі.
+        </p>
+
+        <label for="regexFlags">Прапорці регулярного виразу:</label>
+        <select id="regexFlags">
+            <option value="">Без прапорців</option>
+            <option value="g">g — глобальна заміна</option>
+            <option value="i">i — без урахування регістру</option>
+            <option value="gi">gi — глобально та без регістру</option>
+            <option value="m">m — багаторядковий режим</option>
+        </select>
+
+        <p>
+            <button type="button" onclick="replaceSymbols()">Замінити s на 1</button>
+            <button type="button" onclick="resetSampleText()">Відновити текст</button>
+        </p>
+
+        <p id="replaceResult"></p>
+    </section>
+
+    <section>
+        <h3>Перевірка та обробка даних</h3>
+
+        <p>
+            <label for="mobilePhone">Мобільний номер телефону:</label><br>
+            <input type="text" id="mobilePhone" placeholder="+380671234567">
+            <button type="button" onclick="testMobilePhone()">Перевірити</button>
+        </p>
+        <p id="mobileResult"></p>
+
+        <p>
+            <label for="cityIndex">Поштовий індекс Тернополя:</label><br>
+            <input type="text" id="cityIndex" placeholder="79000">
+            <button type="button" onclick="testLvivIndex()">Перевірити</button>
+        </p>
+        <p id="indexResult"></p>
+
+        <p>
+            <label for="cityPhone">Міський номер телефону:</label><br>
+            <input type="text" id="cityPhone" placeholder="(032)2977777">
+            <button type="button" onclick="testLvivPhone()">Перевірити</button>
+        </p>
+        <p id="cityPhoneResult"></p>
+
+        <p>
+            <label for="spaceText">Текст із зайвими пробілами:</label><br>
+            <input type="text" id="spaceText" value="  Приклад    тексту   ">
+            <button type="button" onclick="testTrimSpaces()">Видалити зайві пробіли</button>
+        </p>
+        <p id="spaceResult"></p>
+
+        <p>
+            <label for="htmlText">Текст із HTML-тегами:</label><br>
+            <textarea id="htmlText" rows="3">&lt;p&gt;Приклад &lt;font color="red"&gt;тексту&lt;/font&gt;&lt;/p&gt;</textarea>
+            <button type="button" onclick="testRemoveTags()">Видалити теги</button>
+        </p>
+        <p id="htmlResult"></p>
+
+        <p>
+            <label for="integerValue">Додатне ціле число:</label><br>
+            <input type="text" id="integerValue" placeholder="123">
+            <button type="button" onclick="testInteger()">Перевірити</button>
+        </p>
+        <p id="integerResult"></p>
+
+        <p>
+            <label for="emailValue">Електронна пошта:</label><br>
+            <input type="text" id="emailValue" placeholder="example@gmail.com">
+            <button type="button" onclick="testEmail()">Перевірити</button>
+        </p>
+        <p id="emailResult"></p>
+
+        <p>
+            <label for="commentText">Текст із HTML-коментарями:</label><br>
+            <textarea id="commentText" rows="3">&lt;p&gt;Текст&lt;/p&gt; &lt;!-- коментар --&gt;</textarea>
+            <button type="button" onclick="testRemoveComments()">Видалити коментарі</button>
+        </p>
+        <p id="commentResult"></p>
+
+        <p>
+            <label for="yearValue">Рік (1900–2099):</label><br>
+            <input type="text" id="yearValue" placeholder="2026">
+            <button type="button" onclick="testYear()">Перевірити</button>
+        </p>
+        <p id="yearResult"></p>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Галайчук Владислав Володиморич, група СІс-31.</p>
+    <p>ТНТУ ім. Івана Пулюя</p>
+</footer>
+
+</body>
+</html>

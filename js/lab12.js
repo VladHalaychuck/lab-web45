@@ -117,3 +117,126 @@ function registerSubmit() {
     alert("Дані прийнято!");
     return false;
 }
+
+
+// Заміна символів із використанням прапорців регулярного виразу
+const originalSampleText =
+    "Кожен студент групи СІс-31 вивчає JavaScript з посмішкою на обличчі.";
+
+function replaceSymbols() {
+    const flags = document.getElementById("regexFlags").value;
+    const regex = new RegExp("s", flags);
+
+    document.getElementById("replaceResult").textContent =
+        originalSampleText.replace(regex, "1");
+}
+
+function resetSampleText() {
+    document.getElementById("replaceResult").textContent = "";
+}
+
+// Перевірка мобільного номера українських операторів
+function isMobilePhone(phone) {
+    phone = phone.replace(/[\s\-()]/g, "");
+
+    return /^(\+?38|8)?(050|063|066|067|068|073|075|091|092|093|094|095|096|097|098|099)\d{7}$/.test(phone);
+}
+
+function testMobilePhone() {
+    const value = document.getElementById("mobilePhone").value;
+
+    document.getElementById("mobileResult").textContent =
+        isMobilePhone(value) ? "Номер телефону правильний." : "Неправильний номер телефону.";
+}
+
+// Перевірка поштового індексу Львова
+function isLvivIndex(index) {
+    return /^79\d{3}$/.test(index);
+}
+
+function testLvivIndex() {
+    const value = document.getElementById("cityIndex").value;
+
+    document.getElementById("indexResult").textContent =
+        isLvivIndex(value) ? "Індекс правильний." : "Індекс неправильний.";
+}
+
+// Перевірка міського номера Львова
+function isLvivPhone(phone) {
+    phone = phone.replace(/[\s\-()]/g, "");
+
+    return /^(032)?\d{7}$/.test(phone);
+}
+
+function testLvivPhone() {
+    const value = document.getElementById("cityPhone").value;
+
+    document.getElementById("cityPhoneResult").textContent =
+        isLvivPhone(value) ? "Номер правильний." : "Номер неправильний.";
+}
+
+// Видалення пробілів на початку та в кінці
+function trimSpaces(text) {
+    return text.replace(/^\s+|\s+$/g, "");
+}
+
+function testTrimSpaces() {
+    const value = document.getElementById("spaceText").value;
+
+    document.getElementById("spaceResult").textContent =
+        trimSpaces(value);
+}
+
+// Видалення HTML-тегів p, font, br, hr
+function removeTags(text) {
+    return text.replace(/<\/?(p|font|br|hr)\b[^>]*>/gi, "");
+}
+
+function testRemoveTags() {
+    const value = document.getElementById("htmlText").value;
+
+    document.getElementById("htmlResult").textContent =
+        removeTags(value);
+}
+
+// Перевірка додатного цілого числа
+function testInteger() {
+    const value = document.getElementById("integerValue").value;
+
+    document.getElementById("integerResult").textContent =
+        /^[1-9]\d*$/.test(value) ? "Число правильне." : "Введіть додатне ціле число.";
+}
+
+// Перевірка електронної пошти
+function testEmail() {
+    const value = document.getElementById("emailValue").value;
+
+    document.getElementById("emailResult").textContent =
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
+            ? "Адреса електронної пошти правильна."
+            : "Неправильна адреса електронної пошти.";
+}
+
+// Видалення HTML-коментарів
+function removeComments(text) {
+    return text.replace(/<!--[\s\S]*?-->/g, "");
+}
+
+function testRemoveComments() {
+    const value = document.getElementById("commentText").value;
+
+    document.getElementById("commentResult").textContent =
+        removeComments(value);
+}
+
+// Перевірка року в діапазоні 1900–2099
+function isYear(year) {
+    return /^(19|20)\d{2}$/.test(year);
+}
+
+function testYear() {
+    const value = document.getElementById("yearValue").value;
+
+    document.getElementById("yearResult").textContent =
+        isYear(value) ? "Рік правильний." : "Введіть рік від 1900 до 2099.";
+}
