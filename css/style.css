@@ -809,3 +809,65 @@ main.content .hobby-card p {
 .error-box a:hover {
     background: #e47b16;
 }
+
+/* Оформлення віджетів */
+.weather-widget,
+.news-widget,
+.map-widget,
+.currency-widget {
+    width: 100%;
+    max-width: 465px;
+    margin: 25px 0 25px auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #c8d7e6;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(31, 58, 95, 0.10);
+}
+
+/* Заголовки віджетів */
+.weather-widget h2,
+.news-widget h2,
+.map-widget h2,
+.currency-widget h2 {
+    margin: 0 0 15px;
+    color: #1f3a5f;
+    font-size: 21px;
+    text-align: left;
+    border-bottom: 2px solid #dbe6f1;
+    padding-bottom: 10px;
+}
+
+/* Адаптація вбудованих елементів */
+.news-widget iframe,
+.map-widget iframe {
+    display: block;
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+.currency-widget iframe {
+    max-width: 100%;
+}
+
+/* Посилання під картою */
+.map-widget a {
+    color: #345b83;
+    text-decoration: none;
+}
+
+.map-widget a:hover {
+    text-decoration: underline;
+}
+
+/* Відображення на вузьких екранах */
+@media (max-width: 600px) {
+    .weather-widget,
+    .news-widget,
+    .map-widget,
+    .currency-widget {
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+}
