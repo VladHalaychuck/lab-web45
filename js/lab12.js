@@ -73,3 +73,47 @@ function showRows() {
         row.style.visibility = "visible";
     });
 }
+
+
+function checkRegister() {
+    const name = document.getElementById("regName").value.trim();
+    const password = document.getElementById("regPassword").value;
+    const repeatPassword = document.getElementById("regPasswordRepeat").value;
+    const city = document.getElementById("regCity").value;
+
+    const button = document.getElementById("registerButton");
+    const hint = document.getElementById("registerHint");
+
+    const messages = [];
+
+    if (name === "") {
+        messages.push("введіть ім'я користувача");
+    }
+
+    if (password === "") {
+        messages.push("введіть пароль");
+    }
+
+    if (repeatPassword === "") {
+        messages.push("повторіть пароль");
+    } else if (password !== repeatPassword) {
+        messages.push("паролі не збігаються");
+    }
+
+    if (city === "") {
+        messages.push("оберіть місто");
+    }
+
+    button.disabled = messages.length > 0;
+
+    if (messages.length > 0) {
+        hint.textContent = "Необхідно: " + messages.join("; ") + ".";
+    } else {
+        hint.textContent = "Усі дані введено правильно. Можна реєструватися.";
+    }
+}
+
+function registerSubmit() {
+    alert("Дані прийнято!");
+    return false;
+}

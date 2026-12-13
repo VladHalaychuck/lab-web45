@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація — Галайчук Владислав</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/lab12.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="wrapper header-content">
+        <img class="my-photo" src="images/photo.jpg" alt="Фото студента">
+        <div class="header-text">
+            <a href="https://tntu.edu.ua/" class="university">
+                Тернопільський національний технічний
+                університет ім. Івана Пулюя
+            </a>
+            <p>Факультет інформаційних систем та технологій</p>
+            <p>Кафедра комп'ютерних систем та мереж</p>
+        </div>
+        <div class="person">
+            <p>Персональна сторінка</p>
+            <h1>Владислав Галайчук Володиморич</h1>
+            <p>Група СІс-31</p>
+        </div>
+    </div>
+</header>
+
+<nav class="main-menu">
+    <ul class="wrapper">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="bio.html">Біографія</a></li>
+        <li><a href="group.html">Моя група</a></li>
+        <li><a href="hobby.html">Хобі</a></li>
+        <li><a href="interesting.html">Цікаве</a></li>
+        <li><a href="forms.html">Форми</a></li>
+        <li class="current"><a href="register.html">Реєстрація</a></li>
+    </ul>
+</nav>
+
+<main class="wrapper content">
+    <h2>Реєстрація користувача</h2>
+
+    <section>
+        <form id="registerForm" onsubmit="return registerSubmit()">
+
+            <p>
+                <label for="regName">Ім'я користувача:</label><br>
+                <input type="text" id="regName" oninput="checkRegister()">
+            </p>
+
+            <p>
+                <label for="regPassword">Пароль:</label><br>
+                <input type="password" id="regPassword" oninput="checkRegister()">
+            </p>
+
+            <p>
+                <label for="regPasswordRepeat">Повторіть пароль:</label><br>
+                <input type="password" id="regPasswordRepeat" oninput="checkRegister()">
+            </p>
+
+            <p>
+                <label for="regCity">Місто:</label><br>
+                <select id="regCity" onchange="checkRegister()">
+                    <option value="">Оберіть місто</option>
+                    <option value="Тернопіль">Тернопіль</option>
+                    <option value="Львів">Львів</option>
+                    <option value="Київ">Київ</option>
+                    <option value="Івано-Франківськ">Івано-Франківськ</option>
+                </select>
+            </p>
+
+            <button type="submit" id="registerButton" disabled>
+                Зареєструватися
+            </button>
+
+            <p id="registerHint">
+                Заповніть усі поля та введіть однакові паролі.
+            </p>
+
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Галайчук Владислав Володиморич, група СІс-31.</p>
+    <p>ТНТУ ім. Івана Пулюя</p>
+</footer>
+
+</body>
+</html>
