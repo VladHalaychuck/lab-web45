@@ -871,3 +871,24 @@ main.content .hobby-card p {
         padding: 15px;
     }
 }
+
+#custom-menu {
+    display: none;
+    position: absolute;
+    background: white;
+    border: 1px solid #1f3a5f;
+    width: 190px;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+#custom-menu div {
+    padding: 10px;
+    cursor: pointer;
+    color: #1f3a5f;
+}
+
+#custom-menu div:hover {
+    border: 1px solid #e67e22;
+    background: #f3f7ff;
+}

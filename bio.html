@@ -152,5 +152,65 @@
     <p>ТНТУ ім. Івана Пулюя</p>
 </footer>
 
+<div id="custom-menu">
+    <div onclick="doAction('copy')">Копіювати</div>
+    <div onclick="doAction('close')">Закрити</div>
+    <div onclick="doAction('increase')">Збільшити шрифт</div>
+    <div onclick="doAction('decrease')">Зменшити шрифт</div>
+    <div onclick="doAction('background')">Змінити фон</div>
+
+</div>
+
+<script>
+    const customMenu = document.getElementById("custom-menu");
+
+    document.addEventListener("contextmenu", function(event) {
+        event.preventDefault();
+
+        customMenu.style.display = "block";
+        customMenu.style.left = event.pageX + "px";
+        customMenu.style.top = event.pageY + "px";
+    });
+
+    document.addEventListener("click", function() {
+        customMenu.style.display = "none";
+    });
+
+    function doAction(actionType) {
+        switch (actionType) {
+            case "copy":
+                navigator.clipboard.writeText(
+                    window.getSelection().toString()
+                );
+                break;
+
+            case "close":
+                window.close();
+                break;
+
+            case "increase":
+                document.body.style.fontSize =
+                    (parseFloat(getComputedStyle(document.body).fontSize) + 2) + "px";
+                break;
+
+            case "decrease":
+                document.body.style.fontSize =
+                    Math.max(8, parseFloat(getComputedStyle(document.body).fontSize) - 2) + "px";
+                break;
+
+            case "background":
+                const colors = ["#dbe6f1", "#f3e5f5", "#e8f5e9", "#fff3e0"];
+                const currentColor = document.body.style.backgroundColor;
+                const nextColor = colors.find(color =>
+                    color !== currentColor
+                );
+                document.body.style.backgroundColor = nextColor;
+                break;
+        }
+
+        customMenu.style.display = "none";
+    }
+</script>
+
 </body>
 </html>
